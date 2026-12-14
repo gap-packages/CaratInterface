@@ -1,6 +1,6 @@
 <?php 
-  $CaratInterface_Version    = '2.3.11';
-  $CARAT_Version             = '19 Aug 2026';
-  $CaratInterface_Date       = '19 Aug 2026';
+  $CaratInterface_Version    = '2.3.12';
+  $CARAT_Version             = '14 Dec 2026';
+  $CaratInterface_Date       = '14 Dec 2026';
   $CaratInterface_Size       = '7009 kB';
 ?>

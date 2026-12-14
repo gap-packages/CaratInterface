@@ -1,3 +1,7 @@
+## 2.3.12 (2026-12-14)
+
+- changed CHANGES format and FSF postal address
+
 ## 2.3.11 (2026-08-19)
 
 - fixed links in manual
