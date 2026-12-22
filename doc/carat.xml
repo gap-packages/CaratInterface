@@ -60,7 +60,7 @@ used to inspect the contents of &CARAT; input and output files.
 <P/>
 Most &CARAT; data files are in either of two formats. The first &CARAT;
 file type is the Matrix File, containing one or several matrices.
-The following routines serve as interface to &CARAT; Matrix Files.
+The following routines serve as an interface to &CARAT; Matrix Files.
 </Description>
 </ManSection>
 <ManSection>
@@ -93,7 +93,7 @@ are represented by a Bravais record, having the following components:
 <Mark><C>size</C></Mark>
 <Item>size of the unimodular group (optional)</Item>
 </List>
-The following routines serve as interface to &CARAT; Bravais Files.
+The following routines serve as an interface to &CARAT; Bravais Files.
 </Description>
 </ManSection>
 <ManSection>
